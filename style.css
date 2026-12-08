@@ -1,0 +1,83 @@
+html {
+    background-color: #eeeeee;
+}
+
+body {
+    color: white;
+    text-shadow:
+    1px 1px 0 black,
+    -1px 1px 0 black,
+    1px -1px 0 black,
+    -1px -1px 0 black;
+
+    max-width: 480px;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0 auto;
+}
+
+#days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+    text-align: center;
+}
+
+#days > div:nth-child(7n+1) {
+    color: palevioletred;
+}
+
+#days > div:nth-child(7n) {
+    color: skyblue;
+}
+
+#month-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.today {
+    background-color: lightblue;
+    border-radius: 8px;
+    color: black;
+    font-weight: bold;
+}
+
+.selected {
+    background-color: orange;
+    border-radius: 8px;
+}
+
+#diary {
+    margin-top: 2em;
+}
+
+#diary-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+#diary-text {
+    width: 90%;
+    box-sizing: border-box;
+    font-size: 16px;
+    display: block;
+    margin: 0 auto;
+}
+
+.day {
+    cursor: pointer;
+}
+
+.mark {
+    height: 20px;
+    color: green;
+    font-weight: bold;
+}
